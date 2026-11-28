@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { font-family: 'Segoe UI', system-ui, sans-serif; color: #1e293b; }
+
+/* Dark mode (toggle in header) */
+.dark body, .dark .bg-slate-50 { background: #0f172a; color: #e2e8f0; }
+.dark .bg-white { background: #1e293b; color: #e2e8f0; }
+.dark input, .dark select { background: #0f172a; color: #e2e8f0; border-color: #94a3b8; }
+.dark .text-slate-700, .dark .text-slate-800 { color: #cbd5e1; }
+.dark .text-primary { color: #93c5fd; }
+.dark .text-danger { color: #fca5a5; }
+.dark .text-green-800 { color: #86efac; }
+.dark .text-amber-800, .dark .text-amber-900 { color: #fcd34d; }
+.dark .border-slate-300, .dark .border-slate-400, .dark .border-slate-500, .dark .border-slate-600 { border-color: #94a3b8; }
